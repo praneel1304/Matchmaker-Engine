@@ -1,0 +1,24 @@
+# C++ build artifacts
+build/
+*.o
+*.out
+*.exe
+*.so
+*.pyd
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Redis/OS files
+.DS_Store
+dump.rdb
+
+# CMake artifacts
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
